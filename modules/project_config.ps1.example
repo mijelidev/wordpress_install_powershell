@@ -1,0 +1,20 @@
+# Příklad konfiguračního souboru pro instalaci WordPressu.
+# Zkopírujte tento soubor do `project_config.ps1` a upravte hodnoty podle svých potřeb.
+
+$PROJECT_NAME = "nazev-projektu"       # Název projektu, použije se pro název adresáře a databáze.
+$SITE_TITLE = "Název webu"             # Titulek webu, který se zobrazí v záhlaví prohlížeče.
+$HOME_PAGE_TITLE = "Úvodní stránka"    # Název úvodní stránky, která se vytvoří po instalaci.
+$SITE_URL = "http://$($PROJECT_NAME).test" # URL adresa webu. Pro lokální vývoj se často používá koncovka .test.
+$DB_USER = "root"                      # Uživatel pro připojení k databázi.
+$DB_PASS = ""                          # Heslo pro připojení k databázi.
+
+# Jazyk a časová zóna
+$WP_LOCALE = "cs_CZ"                   # Jazyk WordPressu (např. "en_US", "cs_CZ").
+$WP_TIMEZONE = "Europe/Prague"         # Časová zóna (např. "UTC+0", "Europe/Prague").
+
+# Nastavení chování WordPressu
+$AUTOSAVE_INTERVAL = 86400             # Interval automatického ukládání v sekundách (86400 = 24 hodin, pro deaktivaci).
+
+# Multisite
+$MULTISITE = $false                    # Nastavte na $true pro aktivaci WordPress Multisite.
+$MULTISITE_MODE = "subdirectory"       # Režim Multisite: "subdomain" nebo "subdirectory".

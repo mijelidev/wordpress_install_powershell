@@ -1,0 +1,23 @@
+# Tento soubor .gitignore je určen pro repozitář s instalačními skripty,
+# nikoliv pro samotný nainstalovaný WordPress. Adresář s WordPressem,
+# který tento skript vytvoří, se nachází o úroveň výše a měl by mít
+# svůj vlastní .gitignore, pokud se rozhodnete ho verzovat.
+
+# Ignorovat uživatelský konfigurační soubor s citlivými daty
+modules/project_config.ps1
+
+# Ignorovat soubory a adresáře specifické pro vývojové prostředí
+.vscode/
+.idea/
+
+# Ignorovat soubory generované operačním systémem
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Ignorovat logy a dočasné soubory
+*.log
+temp/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

@@ -1,0 +1,70 @@
+
+# Root ignore
+
+/*
+!.gitignore
+!wp-content/
+
+
+# In wp-content ignore everything except plugins / themes / mu-plugins
+
+wp-content/*
+!wp-content/plugins/
+!wp-content/themes/
+!wp-content/mu-plugins/
+
+# Inside the above folders ignore everything unless explicitly whitelisted
+wp-content/plugins/*
+wp-content/themes/*
+wp-content/mu-plugins/*
+
+
+# Common files and folders to ignore
+wp-config.php
+wp-config-*.php
+.htaccess
+wp-config-sample.php
+
+# Uploads, cache, upgrade
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+
+# Plugin-related / cache / logs
+wp-content/db.php
+wp-content/object-cache.php
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+wp-content/wflogs/
+wp-content/backups/
+wp-content/backup-db/
+
+# System / OS / editor
+.DS_Store
+Thumbs.db
+node_modules/
+vendor/
+*.log
+*.sql
+*.sqlite
+.*
+~*
+.idea/
+.vscode/
+*.swp
+
+
+# Whitelist – explicitly allow these files / folders
+!.gitignore
+!.editorconfig
+!composer.json
+!README.md
+
+# Backup DB
+!.db/
+!.db/*.sql
+
+# Allow specific plugins / themes you want to version control
+#!wp-content/plugins/my-custom-plugin/
+#!wp-content/themes/my-custom-theme/
+#!wp-content/mu-plugins/my-mu-plugin/
